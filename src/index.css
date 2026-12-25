@@ -1,0 +1,123 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+/* Refined scrollbars matching light/dark surfaces */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.28);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.45);
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.24);
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.4);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Subtle syntax highlighting colors — WCAG AA compliant in light and dark */
+.tok-kw {
+  color: #1d4ed8;
+  font-weight: 500;
+}
+.dark .tok-kw {
+  color: #7ab3ff;
+}
+
+.tok-str {
+  color: #047857;
+}
+.dark .tok-str {
+  color: #6ee7b7;
+}
+
+.tok-num {
+  color: #b45309;
+}
+.dark .tok-num {
+  color: #fcd34d;
+}
+
+.tok-cmt {
+  color: #64748b;
+  font-style: italic;
+}
+.dark .tok-cmt {
+  color: #8292a8;
+}
+
+.tok-type {
+  color: #6d28d9;
+}
+.dark .tok-type {
+  color: #c4b5fd;
+}
+
+.tok-fn {
+  color: #0f766e;
+}
+.dark .tok-fn {
+  color: #5eead4;
+}
+
+.tok-ann {
+  color: #9f1239;
+}
+.dark .tok-ann {
+  color: #fda4af;
+}

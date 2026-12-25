@@ -1,0 +1,8 @@
+{
+  "name": "Remix CodeBranch",
+  "description": "Explore multiple solutions to any coding problem in your chosen language with explanations, Big-O complexity analysis, visual execution flow traces, and test cases.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
