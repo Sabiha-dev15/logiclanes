@@ -120,3 +120,8 @@ All AI calls and subprocess executions are handled server-side in `server.ts`:
 
 - Program history and theme preferences are stored locally in the browser (`localStorage`); no user database is required.
 - Never commit your `.env` file or real `GEMINI_API_KEY` to GitHub.
+
+## 👤 Author
+
+**Sabiha** — Aspiring Software Engineer focused on Java backend development, Spring Boot, AI-powered applications, and building production-ready systems with strong testing practices.
+
